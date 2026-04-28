@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nest & Rest - College Hostel Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<!-- Before -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/auth.css">
+<script src="js/auth.js"></script>
+<script src="js/script.js"></script>
+
+<!-- After -->
+<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/auth.css?v=2">
+<script src="js/auth.js?v=2"></script>
+<script src="js/script.js?v=2"></script>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo"><i class="fas fa-building"></i><span>Nest &amp; Rest Hostel</span></div>
+        <ul class="nav-menu">
+            <li><a href="#home"  class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#rooms" class="nav-link">Rooms</a></li>
+            <li><a href="#booking" class="nav-link">Book Room</a></li>
+            <li><a href="#" class="nav-link" id="navComplaintBtn">Complaints</a></li>
+            <li><a href="admin/login.php" class="nav-link admin-btn"><i class="fas fa-shield-halved"></i> Admin</a></li>
+            <li><a href="#" class="nav-link student-btn" id="navStudentLoginBtn"><i class="fas fa-user-graduate"></i> Student Login</a></li>
+        </ul>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 class="hero-title">Welcome to Nest &amp; Rest College Hostel</h1>
+        <p class="hero-subtitle">A home away from home for students</p>
+        <div class="hero-buttons">
+            <a href="#booking" class="cta-button"><i class="fas fa-bed"></i> Book Your Room</a>
+            <a href="#" class="cta-button cta-outline" id="heroRegisterBtn"><i class="fas fa-user-plus"></i> Register Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+    <div class="container">
+        <h2 class="section-title">About Our Hostel</h2>
+        <div class="about-grid">
+            <div class="about-card"><i class="fas fa-shield-alt"></i><h3>24/7 Security</h3><p>Round-the-clock CCTV surveillance and security personnel.</p></div>
+            <div class="about-card"><i class="fas fa-wifi"></i><h3>High-Speed WiFi</h3><p>Free unlimited high-speed internet for all residents.</p></div>
+            <div class="about-card"><i class="fas fa-utensils"></i><h3>Canteen Facility</h3><p>Hygienic and nutritious meals served three times a day.</p></div>
+            <div class="about-card"><i class="fas fa-book-reader"></i><h3>Study Room</h3><p>Dedicated quiet study areas with comfortable seating.</p></div>
+            <div class="about-card"><i class="fas fa-gamepad"></i><h3>Recreation</h3><p>Indoor games, common lounges, and spaces to unwind.</p></div>
+            <div class="about-card"><i class="fas fa-hands-helping"></i><h3>24/7 Support</h3><p>Dedicated support staff available round the clock.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ROOMS -->
+<section id="rooms" class="rooms-section">
+    <div class="container">
+        <h2 class="section-title">Room Details</h2>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <div class="room-image"><i class="fas fa-bed room-icon"></i><span class="room-badge">Single</span></div>
+                <div class="room-content">
+                    <h3>Single Occupancy</h3>
+                    <div class="room-price">Rs.4,500 <span>/month</span></div>
+                    <ul class="room-features">
+                        <li><i class="fas fa-check-circle"></i> Private room with attached bathroom</li>
+                        <li><i class="fas fa-check-circle"></i> AC &amp; High-speed WiFi</li>
+                        <li><i class="fas fa-check-circle"></i> Study table &amp; wardrobe</li>
+                        <li><i class="fas fa-check-circle"></i> 24/7 hot water</li>
+                    </ul>
+                    <a href="#booking" class="book-btn">Book Now</a>
+                </div>
+            </div>
+            <div class="room-card popular">
+                <span class="popular-tag">Most Popular</span>
+                <div class="room-image" style="background:linear-gradient(135deg,#7c3aed,#4f46e5)">
+                    <i class="fas fa-bed room-icon"></i><span class="room-badge">Double</span>
+                </div>
+                <div class="room-content">
+                    <h3>Double Sharing</h3>
+                    <div class="room-price">Rs.3,200 <span>/month</span></div>
+                    <ul class="room-features">
+                        <li><i class="fas fa-check-circle"></i> Shared room for 2 students</li>
+                        <li><i class="fas fa-check-circle"></i> AC &amp; High-speed WiFi</li>
+                        <li><i class="fas fa-check-circle"></i> Individual study tables</li>
+                        <li><i class="fas fa-check-circle"></i> Common bathroom</li>
+                    </ul>
+                    <a href="#booking" class="book-btn">Book Now</a>
+                </div>
+            </div>
+            <div class="room-card">
+                <div class="room-image" style="background:linear-gradient(135deg,#059669,#047857)">
+                    <i class="fas fa-bed room-icon"></i><span class="room-badge">Triple</span>
+                </div>
+                <div class="room-content">
+                    <h3>Triple Sharing</h3>
+                    <div class="room-price">Rs.2,500 <span>/month</span></div>
+                    <ul class="room-features">
+                        <li><i class="fas fa-check-circle"></i> Shared room for 3 students</li>
+                        <li><i class="fas fa-check-circle"></i> Fan &amp; High-speed WiFi</li>
+                        <li><i class="fas fa-check-circle"></i> Shared study space</li>
+                        <li><i class="fas fa-check-circle"></i> Common bathroom</li>
+                    </ul>
+                    <a href="#booking" class="book-btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="booking-section">
+    <div class="container">
+        <h2 class="section-title">Book Your Room</h2>
+        <div class="booking-container">
+            <div class="booking-form">
+                <div id="bookingLoginNotice" class="notice-box" style="display:none;">
+                    <i class="fas fa-info-circle"></i>
+                    Please <a href="#" id="bookingLoginLink">login</a> or <a href="#" id="bookingRegisterLink">register</a> to book a room.
+                </div>
+                <form id="bookingForm" style="display:none;">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-door-open"></i> Select Room</label>
+                            <select name="room_id" id="roomSelect" required></select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar"></i> Check-in Date</label>
+                            <input type="date" name="check_in_date" id="checkIn" required>
+                        </div>
+                    </div>
+                    <div id="bookingFormMsg" class="form-msg" style="display:none;"></div>
+                    <button type="submit" class="submit-btn" id="bookingSubmitBtn">
+                        <i class="fas fa-paper-plane"></i> Submit Booking Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-building"></i> Nest &amp; Rest Hostel</h3>
+                <p>Providing comfortable and safe accommodation for college students.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#rooms">Rooms</a></li>
+                    <li><a href="#booking">Booking</a></li>
+                    <li><a href="admin/login.php">Admin Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 College Road, Campus Area</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="422a2d3136272e02212d2e2e2725276c272637">[email&#160;protected]</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2025 Nest &amp; Rest Hostel Management System. All rights reserved.</p></div>
+    </div>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal-overlay">
+    <div class="modal-box">
+        <button class="modal-close" id="closeLoginModal"><i class="fas fa-times"></i></button>
+        <div class="modal-header">
+            <i class="fas fa-user-graduate"></i>
+            <h2>Student Login</h2>
+            <p>Access your hostel dashboard</p>
+        </div>
+        <div id="loginMsg" class="form-msg" style="display:none;"></div>
+        <form id="loginForm">
+            <div class="form-group mb">
+                <label class="flabel"><i class="fas fa-envelope"></i> Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email" required class="finput">
+            </div>
+            <div class="form-group mb">
+                <label class="flabel"><i class="fas fa-lock"></i> Password</label>
+                <input type="password" name="password" placeholder="Enter your password" required class="finput">
+            </div>
+            <button type="submit" class="submit-btn" id="loginSubmitBtn">
+                <i class="fas fa-sign-in-alt"></i> Login
+            </button>
+        </form>
+        <p class="modal-switch">Don't have an account? <a href="#" id="switchToRegister">Register here</a></p>
+    </div>
+</div>
+
+<!-- REGISTER MODAL -->
+<div id="registerModal" class="modal-overlay">
+    <div class="modal-box modal-box-wide">
+        <button class="modal-close" id="closeRegisterModal"><i class="fas fa-times"></i></button>
+        <div class="modal-header">
+            <i class="fas fa-user-plus"></i>
+            <h2>Student Registration</h2>
+            <p>Create your hostel account</p>
+        </div>
+        <div id="registerMsg" class="form-msg" style="display:none;"></div>
+        <form id="registerForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="flabel">Full Name</label>
+                    <input type="text" name="full_name" placeholder="Your full name" required class="finput">
+                </div>
+                <div class="form-group">
+                    <label class="flabel">Roll Number</label>
+                    <input type="text" name="roll_number" placeholder="e.g. CS2024001" required class="finput">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="flabel">Email</label>
+                    <input type="email" name="email" placeholder="Your college email" required class="finput">
+                </div>
+                <div class="form-group">
+                    <label class="flabel">Password</label>
+                    <input type="password" name="password" placeholder="Min 6 characters" required class="finput">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="flabel">Phone</label>
+                    <input type="text" name="phone" placeholder="10-digit phone" required class="finput">
+                </div>
+                <div class="form-group">
+                    <label class="flabel">Course</label>
+                    <select name="course" required class="finput">
+                        <option value="">Select Course</option>
+                        <option>B.Tech</option><option>B.Sc</option><option>B.Com</option>
+                        <option>BBA</option><option>MBA</option><option>MCA</option><option>M.Tech</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="flabel">Year</label>
+                    <select name="year" required class="finput">
+                        <option value="">Select Year</option>
+                        <option>1st Year</option><option>2nd Year</option>
+                        <option>3rd Year</option><option>4th Year</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="flabel">Guardian Name</label>
+                    <input type="text" name="guardian_name" placeholder="Parent/Guardian name" required class="finput">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="flabel">Guardian Phone</label>
+                    <input type="text" name="guardian_phone" placeholder="10-digit phone" required class="finput">
+                </div>
+                <div class="form-group">
+                    <label class="flabel">Home Address</label>
+                    <input type="text" name="address" placeholder="Your home address" required class="finput">
+                </div>
+            </div>
+            <button type="submit" class="submit-btn" id="registerSubmitBtn">
+                <i class="fas fa-user-plus"></i> Create Account
+            </button>
+        </form>
+        <p class="modal-switch">Already registered? <a href="#" id="switchToLogin">Login here</a></p>
+    </div>
+</div>
+
+<!-- COMPLAINT MODAL -->
+<div id="complaintModal" class="modal-overlay">
+    <div class="modal-box modal-box-wide">
+        <button class="modal-close" id="closeComplaintModal"><i class="fas fa-times"></i></button>
+        <div class="modal-header">
+            <i class="fas fa-comment-dots"></i>
+            <h2>Submit Complaint / Feedback</h2>
+            <p>We value your feedback and resolve issues promptly</p>
+        </div>
+        <div id="complaintMsg" class="form-msg" style="display:none;"></div>
+        <div id="complaintGuestNotice" class="notice-box" style="display:none;">
+            <i class="fas fa-lock"></i> Please <a href="#" id="complaintLoginLink">login</a> to submit a complaint.
+        </div>
+        <form id="complaintForm" style="display:none;">
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="flabel">Type</label>
+                    <select name="type" required class="finput">
+                        <option value="">Select Type</option>
+                        <option>Complaint</option><option>Feedback</option><option>Suggestion</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="flabel">Category</label>
+                    <select name="category" required class="finput">
+                        <option value="">Select Category</option>
+                        <option>Room Maintenance</option><option>Mess/Food</option>
+                        <option>WiFi/Internet</option><option>Electricity/Water</option>
+                        <option>Security</option><option>Cleanliness</option>
+                        <option>Staff Behaviour</option><option>Other</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="flabel">Priority</label>
+                    <select name="priority" required class="finput">
+                        <option value="">Select Priority</option>
+                        <option>Low</option><option>Medium</option><option>High</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="flabel">Subject</label>
+                    <input type="text" name="subject" placeholder="Brief subject" required class="finput">
+                </div>
+            </div>
+            <div class="form-group" style="margin-bottom:1rem;">
+                <label class="flabel">Message</label>
+                <textarea name="message" rows="4" placeholder="Describe your complaint in detail..." required class="finput" style="resize:vertical;"></textarea>
+            </div>
+            <button type="submit" class="submit-btn" id="complaintSubmitBtn">
+                <i class="fas fa-paper-plane"></i> Submit Complaint
+            </button>

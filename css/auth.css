@@ -1,0 +1,144 @@
+/* ================================================================
+   AUTH.CSS  -  Modal overlays, login, register, complaint styles
+================================================================ */
+
+/* Hero extra buttons */
+.hero-buttons { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+.cta-outline  { background:transparent; border:2px solid #fff; color:#fff; }
+.cta-outline:hover { background:rgba(255,255,255,0.15); }
+
+/* Student nav button */
+.student-btn {
+    background: #10b981 !important;
+    padding: 0.5rem 1.5rem !important;
+    border-radius: 25px !important;
+    font-weight: 600 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
+}
+.student-btn:hover { background: #059669 !important; transform: translateY(-2px); }
+.student-btn::after { display: none !important; }
+
+/* ----------------------------------------------------------------
+   MODAL OVERLAY  –  hidden by default, shown as flex when active
+---------------------------------------------------------------- */
+.modal-overlay {
+    display: none;                 /* HIDDEN by default */
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    overflow-y: auto;
+}
+/* When JS sets display:flex the animation kicks in */
+.modal-overlay[style*="flex"] {
+    animation: overlayFadeIn .25s ease;
+}
+@keyframes overlayFadeIn { from{opacity:0} to{opacity:1} }
+
+.modal-box {
+    background: #fff;
+    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    width: 100%;
+    max-width: 480px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,.3);
+    animation: boxSlideUp .3s ease;
+    max-height: 90vh;
+    overflow-y: auto;
+    margin: auto;
+}
+.modal-box-wide { max-width: 700px; }
+
+@keyframes boxSlideUp {
+    from { opacity:0; transform:translateY(30px); }
+    to   { opacity:1; transform:translateY(0);    }
+}
+
+.modal-close {
+    position: absolute; top:.9rem; right:.9rem;
+    background: #f3f4f6;
+    border: none; cursor: pointer;
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    font-size: 1rem; color: #374151;
+    display: flex; align-items: center; justify-content: center;
+    transition: background .2s;
+}
+.modal-close:hover { background:#e5e7eb; }
+
+.modal-header {
+    text-align: center;
+    margin-bottom: 1.8rem;
+}
+.modal-header i    { font-size:2.8rem; color:#2563eb; margin-bottom:.5rem; display:block; }
+.modal-header h2   { font-size:1.6rem; color:#1f2937; margin-bottom:.3rem; }
+.modal-header p    { color:#6b7280; font-size:.95rem; }
+
+.modal-switch      { text-align:center; margin-top:1.2rem; font-size:.9rem; color:#6b7280; }
+.modal-switch a    { color:#2563eb; font-weight:600; text-decoration:none; }
+.modal-switch a:hover { text-decoration:underline; }
+
+/* ----------------------------------------------------------------
+   FORM HELPERS
+---------------------------------------------------------------- */
+.flabel {
+    display: block;
+    font-weight: 600;
+    font-size: .9rem;
+    margin-bottom: .4rem;
+    color: #374151;
+}
+.finput {
+    width: 100%;
+    padding: .78rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: .95rem;
+    transition: border .2s;
+    box-sizing: border-box;
+}
+.finput:focus { outline:none; border-color:#2563eb; box-shadow:0 0 0 3px rgba(37,99,235,.1); }
+.mb { margin-bottom: 1.2rem; }
+
+/* ----------------------------------------------------------------
+   FEEDBACK MESSAGES
+---------------------------------------------------------------- */
+.form-msg {
+    padding: .8rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-size: .9rem;
+    font-weight: 500;
+}
+.form-msg.success { background:#d1fae5; color:#065f46; border-left:4px solid #10b981; }
+.form-msg.error   { background:#fee2e2; color:#991b1b; border-left:4px solid #ef4444; }
+
+/* ----------------------------------------------------------------
+   NOTICE BOX
+---------------------------------------------------------------- */
+.notice-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+    border-radius: 8px;
+    padding: .9rem 1.2rem;
+    margin-bottom: 1.2rem;
+    font-size: .95rem;
+}
+.notice-box i { margin-right:.4rem; }
+.notice-box a { color:#2563eb; font-weight:600; }
+
+/* ----------------------------------------------------------------
+   RESPONSIVE
+---------------------------------------------------------------- */
+@media (max-width:600px) {
+    .modal-box { padding:2rem 1.2rem; }
+    .modal-box-wide { max-width:100%; }
+}
